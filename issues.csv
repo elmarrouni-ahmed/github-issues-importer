@@ -1,0 +1,11 @@
+title,body,labels,milestone
+"Setup project structure","Add tools/ and web/ folders and document how to run the importer.","documentation,enhancement","v0.1"
+"Add README usage section","Explain how to create PAT, set env var, and run dry-run.","documentation","v0.1"
+"Create .gitignore","Ignore .venv and python cache files.","chore","v0.1"
+"Add sample CSV file","Provide 10 example issues to validate the importer end-to-end.","enhancement","v0.1"
+"Improve HTML navigation","Add better links and titles between index and page2.","ui,enhancement","v0.1"
+"Handle missing labels gracefully","If label doesn't exist, create it or skip with warning.","bug,enhancement","v0.2"
+"Support semicolon-separated labels","Allow labels like 'bug;ui;help wanted' in CSV.","enhancement","v0.2"
+"Add retry/backoff for rate limits","Implement retry-after and reset-time sleeping logic.","security,bug","v0.2"
+"Add dry-run output formatting","Print a clean summary of what would be created.","enhancement","v0.2"
+"Add basic validation","Skip rows with empty titles and report row number.","bug","v0.2"
